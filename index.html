@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fffafc">
+  <meta name="description" content="Uma surpresa feita com carinho.">
+  <title>Uma surpresa para você ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-heart heart-a">♡</div><div class="ambient-heart heart-b">♡</div>
+  <main class="shell">
+    <section class="screen active" id="welcome" aria-labelledby="welcome-title">
+      <div class="tiny-heart">♡</div>
+      <p class="eyebrow">UM PRESENTE FEITO COM CARINHO</p>
+      <h1 id="welcome-title">Oi, meu amor</h1>
+      <p class="lead">Tenho uma surpresa para você…</p>
+      <p class="sublead">Preparei algo para você.</p>
+      <button class="primary" id="openBtn">Abrir minha surpresa <span>♡</span></button>
+      <p class="hint">Coloque o som e aproveite cada pedacinho.</p>
+    </section>
+
+    <section class="screen" id="letter" aria-labelledby="letter-title">
+      <p class="eyebrow">ALGUMAS PALAVRAS PARA VOCÊ</p>
+      <h2 id="letter-title">De coração…</h2>
+      <article class="letter-card">
+        <p>Às vezes eu fico pensando em como duas pessoas podem ter tantos momentos difíceis e, mesmo assim, continuar tendo tanto significado uma para a outra.</p>
+        <p>Eu sei que não somos perfeitos. Sei que existem coisas que machucam, palavras que poderiam ter sido diferentes e situações que talvez nunca devessem ter acontecido. Também sei que amar alguém não significa acertar sempre, mas significa reconhecer os próprios erros e ter vontade de fazer diferente.</p>
+        <p>Quero que você saiba que, apesar de todas as nossas diferenças, das discussões e dos momentos em que parece que não conseguimos nos entender, você é alguém muito especial para miim.</p>
+        <p>Eu não quero que a nossa história seja marcada apenas pelos nossos desentendimentos. Quero que a gente consiga olhar um para o outro e enxergar tudo aquilo que nos aproximou, os sorrisos, os momentos bons, o carinho e tudo que ainda podemos construir.</p>
+        <p class="signoff">Te amo muito <span>♡</span></p>
+      </article>
+      <button class="primary" data-next="gallery">Ver nossas fotos <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="gallery" aria-labelledby="gallery-title">
+      <p class="eyebrow">PEDACINHOS DA NOSSA HISTÓRIA</p>
+      <h2 id="gallery-title">Nossas lembranças</h2>
+      <div class="photo-frame">
+        <img id="galleryImage" src="assets/foto-1.jpeg" alt="Fotografia de um momento especial">
+      </div>
+      <p class="caption" id="photoCaption">Momentos que eu voltaria do seu lado.</p>
+      <div class="gallery-controls">
+        <button class="secondary" id="prevPhoto" aria-label="Foto anterior">←</button>
+        <span class="counter" id="photoCounter">01 / 07</span>
+        <button class="secondary" id="nextPhoto" aria-label="Próxima foto">→</button>
+      </div>
+      <button class="primary" id="galleryContinue">Continuar <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="ending" aria-labelledby="ending-title">
+      <p class="eyebrow">ANTES DE TERMINAR…</p>
+      <div class="big-heart" aria-hidden="true">♥</div>
+      <h2 id="ending-title">Uma pergunta para você</h2>
+      <p class="question">Você ainda acredita que a nossa história pode escrever muitos capítulos bonitos?</p>
+      <p class="ending-note">Independentemente da resposta, queria que você soubesse que cada momento bom ao seu lado tem um lugar especial em mim.</p>
+      <p class="final-love">Com carinho, para você. <span>♡</span></p>
+      <button class="text-button" id="replayBtn">Ver novamente</button>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" src="assets/musica.mp3" preload="auto" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>

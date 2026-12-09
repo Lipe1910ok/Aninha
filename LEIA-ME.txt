@@ -1,0 +1,28 @@
+PRESENTE DIGITAL — ANA
+
+Arquivos:
+- index.html: estrutura do site
+- style.css: visual responsivo
+- script.js: navegação, galeria e música
+- assets/: 7 fotos originais e música em MP3
+
+COMO TESTAR:
+1. Extraia o ZIP.
+2. Abra a pasta presente_ana.
+3. Abra index.html em um navegador.
+
+COMO PUBLICAR GRATUITAMENTE COM GITHUB PAGES:
+1. Entre em https://github.com e crie uma conta, se ainda não tiver.
+2. Crie um repositório público chamado presente-para-ana.
+3. Envie TODOS os arquivos e a pasta assets (não envie apenas o ZIP).
+4. No repositório, abra Settings > Pages.
+5. Em Build and deployment, escolha Deploy from a branch.
+6. Selecione a branch main e a pasta / (root), depois Save.
+7. Aguarde a publicação. O GitHub mostrará o endereço do site nessa mesma página.
+
+IMPORTANTE:
+- Não renomeie nem separe os arquivos da pasta assets.
+- A música começa depois do clique em “Abrir minha surpresa”, respeitando as regras do navegador.
+- Se o áudio não tocar no primeiro clique, confira o volume do aparelho e tente tocar novamente.
+- O projeto não usa serviços pagos nem coleta respostas.
+- As fotos foram copiadas sem edição. Uma foto muito parecida com outra foi deixada de fora para manter a galeria com 7 imagens.
